@@ -19,7 +19,7 @@ React Native · Expo · Firebase
 
 ## Current stage
 
-In development. The current application source is awaiting import into the private source workspace. Release availability and device compatibility have not been verified for this portfolio entry.
+In development. A recovered application snapshot is being maintained in the private source repository. Release availability and device compatibility require separate verification.
 
 ## Development focus
 
@@ -27,8 +27,8 @@ Mobile user experience, activity verification, server-side progress calculation 
 
 ## Project materials
 
-This repository publishes the project overview. Source access is managed privately. Future screenshots and demos will use sample accounts and data reviewed for sharing.
+This repository publishes the project overview. Source access is managed privately. Screenshots and short demos will be added after the project owner records and edits them using sample accounts and data reviewed for sharing.
 
 ## Ownership
 
-Project by Hüseyin Alperen Uç. Code, branding and original artwork have no reuse license declared.
+Project by Hüseyin Alperen Uç. Source license notices are maintained with the private application source. Branding, original artwork and third-party assets require separate rights review before reuse.
